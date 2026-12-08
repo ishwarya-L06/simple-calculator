@@ -36,8 +36,8 @@ success {
 echo ' CI Pipeline completed flawlessly! Code stability confirmed.'
 }
 failure {
-echo ' CI Pipeline broken. Check console logs for build failures or breaking test
-regressions.'
+// Fixed (all on one line):
+echo 'Build failed! Please check the logs for build failures or breaking test cases.'
 }
 }
 }
