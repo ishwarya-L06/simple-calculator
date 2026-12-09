@@ -43,7 +43,8 @@ pipeline {
             steps {
                 echo 'Starting SonarQube analysis'
                 withSonarQubeEnv('SonarQube-Local') {
-                    bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar'
+                    bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382:sonar'
+
                 }
             }
         }
